@@ -1,0 +1,6 @@
+*.iso
+*.xdelta
+*.exe
+dist/
+test/
+work/
